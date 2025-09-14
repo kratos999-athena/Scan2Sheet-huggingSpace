@@ -1,0 +1,1 @@
+i tried deploying my scan2sheet project on hugging face with ui 
